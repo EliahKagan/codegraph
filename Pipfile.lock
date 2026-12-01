@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "2875819167aed805648963b1bbdfcdc0a155f25a3eeb8dd5d082af8b5cc8074c"
+            "sha256": "f73f1930a1987ca240e4764d7c4d07bd37c66803510f37f72528f63b43f72490"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -913,12 +913,12 @@
         },
         "typeguard": {
             "hashes": [
-                "sha256:00edaa8da3a133674796cf5ea87d9f4b4c367d77476e185e80251cc13dfbb8c4",
-                "sha256:5e3e3be01e887e7eafae5af63d1f36c849aaa94e3a0112097312aabfa16284f1"
+                "sha256:aca1f365124873d5325b18aad1a3689d62f7184abe32d899413562cf51729d02",
+                "sha256:d94fd3552c5feb6bada6e8bb1167d9916c08d7442141aeb041b847ba9bd1afb1"
             ],
             "index": "pypi",
-            "markers": "python_full_version >= '3.5.3'",
-            "version": "==2.13.3"
+            "markers": "python_version >= '3.10'",
+            "version": "==4.6.1"
         },
         "typing-extensions": {
             "hashes": [
